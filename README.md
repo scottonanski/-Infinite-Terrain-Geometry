@@ -2,6 +2,8 @@
 
 A visually striking experimental 3D terrain simulation built with Three.js. This project demonstrates vertex displacement techniques using heightmaps to create dynamic, procedural-looking landscapes with a seamless infinite scrolling effect.
 
+![Terrain Preview](assets/img/screen-shot.png)
+
 ## 🚀 Overview
 
 This application leverages the power of Three.js to transform static image data into a 3D landscape. By reading the pixel values of a heightmap (`terrain1.png`), the script displaces the vertices of a `PlaneGeometry` to create mountain ranges and valleys. The landscape is composed of multiple planes that cycle continuously, creating the illusion of an endless journey across a wireframe world.
@@ -34,31 +36,6 @@ This application leverages the power of Three.js to transform static image data 
 └── README.md          # Project documentation
 ```
 
-## 🚥 Getting Started
-
-### Prerequisites
-
-You will need a local web server to run this project due to browser security restrictions regarding loading textures from local files (CORS).
-
-### Running Locally
-
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. **Serve the project**:
-   Using `npx` (comes with Node.js):
-   ```bash
-   npx serve .
-   ```
-   Or using Python:
-   ```bash
-   python3 -m http.server
-   ```
-
-3. **View the app**:
-   Open your browser and navigate to `http://localhost:3000` (or the port provided by your server).
 
 ## 🧪 Experiments
 
@@ -70,5 +47,3 @@ You can experiment with different terrains by modifying the texture source in `j
 
 Adjust the `scale` variable in the vertex displacement loop to change the mountain heights!
 
----
-*Created as part of the ThreeJS-Stuff collection.*
